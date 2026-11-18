@@ -3,40 +3,60 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DOQ</title>
+  <title>DOQ Shop</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header>
-    <h1>DOQ</h1>
+  <!-- ===== En-tête (identique sur toutes les pages) ===== -->
+  <header class="entete">
+    <a href="index.html" class="logo">DOQ<span>Shop</span></a>
     <nav>
-      <a href="#accueil">Accueil</a>
-      <a href="#projet">Le projet</a>
-      <a href="#contact">Contact</a>
+      <a href="index.html" class="actif">Boutique</a>
+      <a href="panier.html" class="lien-panier">
+        🛒 Panier <span id="compteur-panier" class="badge" hidden>0</span>
+      </a>
     </nav>
   </header>
 
-  <main>
-    <section id="accueil">
-      <h2>Bienvenue</h2>
-      <p>Site du projet DOQ — en construction.</p>
-    </section>
+  <!-- ===== Bannière ===== -->
+  <section class="banniere">
+    <h1>Bienvenue sur DOQ Shop</h1>
+    <p>Boutique de démonstration : ajoutez des produits au panier pour tester.</p>
+  </section>
 
-    <section id="projet">
-      <h2>Le projet</h2>
-      <p>Description à venir.</p>
-    </section>
+  <main class="conteneur">
+    <!-- ===== Filtres ===== -->
+    <div class="filtres">
+      <div id="categories" class="categories">
+        <!-- Boutons générés par js/boutique.js -->
+      </div>
+      <div class="outils">
+        <input type="search" id="recherche" placeholder="Rechercher un produit…">
+        <select id="tri">
+          <option value="defaut">Trier par</option>
+          <option value="prix-asc">Prix croissant</option>
+          <option value="prix-desc">Prix décroissant</option>
+          <option value="nom">Nom (A→Z)</option>
+        </select>
+      </div>
+    </div>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>À compléter.</p>
-    </section>
+    <!-- ===== Grille des produits ===== -->
+    <div id="grille" class="grille">
+      <!-- Cartes générées par js/boutique.js -->
+    </div>
+    <p id="aucun-resultat" class="vide" hidden>Aucun produit ne correspond à votre recherche.</p>
   </main>
 
-  <footer>
-    <p>&copy; <span id="annee"></span> Projet DOQ</p>
+  <footer class="pied">
+    <p>&copy; <span id="annee"></span> Projet DOQ — boutique de test, aucun paiement réel.</p>
   </footer>
 
-  <script src="js/main.js"></script>
+  <div id="toast" class="toast"></div>
+
+  <!-- L'ordre compte : les données, puis le panier, puis la page -->
+  <script src="js/produits.js"></script>
+  <script src="js/panier.js"></script>
+  <script src="js/boutique.js"></script>
 </body>
 </html>
