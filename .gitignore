@@ -1,0 +1,19 @@
+# Systèmes
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+
+# Secrets — ne jamais committer
+.env
+.env.*
+*.pem
+*.key
+
+# Dépendances / builds (si ajoutés plus tard)
+node_modules/
+dist/
