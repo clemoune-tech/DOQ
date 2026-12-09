@@ -756,6 +756,8 @@ textarea.champ__saisie { min-height: 10rem; resize: vertical; }
 }
 
 .article { padding-bottom: var(--espace-7); }
+/* Réserve la hauteur pendant le chargement : le pied de page ne saute pas */
+#article { min-height: 100vh; }
 .article__entete { max-width: 48rem; }
 .article__haut { display: flex; flex-wrap: wrap; align-items: center; gap: var(--espace-2); margin-bottom: var(--espace-4); }
 .article__titre { font-size: var(--taille-h1); }
