@@ -186,6 +186,25 @@
     });
   }
 
+  /* ---------- Le jaune de la question se trace une fois, à l'arrivée à l'écran ---------- */
+  function initialiserQuestions() {
+    var marques = document.querySelectorAll(".question-anim");
+    if (!marques.length || !("IntersectionObserver" in window)) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    document.documentElement.classList.add("js-anim");
+    var observateur = new IntersectionObserver(function (entrees) {
+      entrees.forEach(function (entree) {
+        if (!entree.isIntersecting) return;
+        entree.target.classList.add("est-visible");
+        observateur.unobserve(entree.target);
+      });
+    }, { threshold: 1 });
+    Array.prototype.forEach.call(marques, function (marque, i) {
+      marque.style.transitionDelay = (i * 150) + "ms";
+      observateur.observe(marque);
+    });
+  }
+
   /* ---------- Lancement ---------- */
   document.documentElement.classList.remove("sans-js");
   initialiserMenu();
@@ -193,4 +212,5 @@
   afficherEmail();
   afficherAnnee();
   initialiserFormulaire();
+  initialiserQuestions();
 })();

@@ -2,7 +2,8 @@
 <html lang="fr" class="sans-js">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
   <title>DoQ · Les métiers qu'on ne voit pas, en gros plan</title>
   <meta name="description" content="DoQ, média vidéo : des reportages courts en immersion pendant 24 heures auprès de métiers hors du commun et de personnalités inspirantes.">
   <meta name="robots" content="index, follow">
@@ -65,17 +66,29 @@
   </header>
 
   <main id="contenu" tabindex="-1">
-    <!-- ===== Bandeau : le logo, la signature, deux appels ===== -->
+    <!-- ===== Bandeau : le logo, la signature, deux appels, la loupe ===== -->
     <section class="bandeau" aria-labelledby="titre-bandeau">
-      <div class="conteneur">
-        <img class="bandeau__logo" src="assets/img/logo-doq-blanc.svg" alt="DoQ" width="220" height="127" fetchpriority="high">
-        <h1 class="bandeau__titre" id="titre-bandeau">Les métiers qu'on ne voit pas, en <mark>gros plan</mark>.</h1>
-        <!-- À REMPLACER : texte de présentation provisoire -->
-        <p class="bandeau__texte">Des reportages courts, en immersion pendant 24 heures, avec celles et ceux qui font des métiers hors du commun. On pose les questions que tout le monde se pose.</p>
-        <div class="bandeau__actions">
-          <a class="bouton bouton--clair" href="articles.html">Voir les contenus <span class="fleche" aria-hidden="true">→</span></a>
-          <a class="bouton bouton--contour-clair" href="contact.html">Pose ta question</a>
+      <div class="conteneur bandeau__grille">
+        <div class="bandeau__texte-bloc">
+          <img class="bandeau__logo" src="assets/img/logo-doq-blanc.svg" alt="DoQ" width="220" height="127" fetchpriority="high">
+          <h1 class="bandeau__titre" id="titre-bandeau">Les métiers qu'on ne voit pas, en <mark>gros plan</mark>.</h1>
+          <!-- À REMPLACER : texte de présentation provisoire -->
+          <p class="bandeau__texte">Des reportages courts, en immersion pendant 24 heures, avec celles et ceux qui font des métiers hors du commun. On pose les questions que tout le monde se pose.</p>
+          <div class="bandeau__actions">
+            <a class="bouton bouton--clair" href="articles.html">Voir les contenus <span class="fleche" aria-hidden="true">→</span></a>
+            <a class="bouton bouton--contour-clair" href="contact.html">Pose ta question</a>
+          </div>
         </div>
+        <!-- À REMPLACER : photo libre provisoire (crédit en bas de page), à remplacer par une image de tournage DoQ -->
+        <figure class="bandeau__loupe">
+          <div class="bandeau__cercle">
+            <img src="assets/img/contenus/une-cordiste-facade-800.webp"
+                 srcset="assets/img/contenus/une-cordiste-facade-400.webp 400w, assets/img/contenus/une-cordiste-facade-800.webp 800w, assets/img/contenus/une-cordiste-facade-1200.webp 1200w"
+                 sizes="(min-width: 1200px) 460px, (min-width: 768px) 360px, 72vw"
+                 alt="Une cordiste suspendue contre la façade vitrée d'une tour, vue d'en bas" width="800" height="533" fetchpriority="high">
+          </div>
+          <figcaption class="bandeau__bulle"><mark>Le vide, on s'y fait&nbsp;?</mark></figcaption>
+        </figure>
       </div>
     </section>
 
@@ -93,38 +106,38 @@
       </div>
     </section>
 
-    <!-- ===== Catégories ===== -->
-    <section class="section section--ciel" aria-labelledby="titre-categories">
+    <!-- ===== Les questions (le jaune, c'est la question) + catégories ===== -->
+    <section class="section section--ciel" aria-labelledby="titre-questions">
       <div class="conteneur">
         <div class="section__entete">
           <div>
-            <h2 class="section__titre" id="titre-categories">Explore par catégorie</h2>
-            <p class="section__intro">Du vide sous un pont au fournil à 2 heures du matin : choisis ton terrain.</p>
+            <h2 class="section__titre" id="titre-questions">Les questions que tout le monde se pose</h2>
+            <p class="section__intro">Celles qu'on n'ose pas poser. Nous, on les pose, caméra allumée.</p>
           </div>
         </div>
-        <ul class="categories" id="liste-categories">
+        <ul class="questions">
+          <li class="questions__carte"><span class="questions__numero">Question 1</span><p class="questions__texte">Tu gagnes <mark class="question-anim">combien</mark> par mois&nbsp;?</p></li>
+          <li class="questions__carte"><span class="questions__numero">Question 2</span><p class="questions__texte">Qu'est-ce que <mark class="question-anim">personne</mark> ne sait sur ton métier&nbsp;?</p></li>
+          <li class="questions__carte"><span class="questions__numero">Question 3</span><p class="questions__texte">Au début, tu avais <mark class="question-anim">peur</mark>&nbsp;?</p></li>
+        </ul>
+        <h3 class="categories__titre" id="titre-categories">Explore par catégorie</h3>
+        <ul class="categories" id="liste-categories" aria-labelledby="titre-categories">
           <li><a class="pastille" href="articles.html">Tous les contenus</a></li>
         </ul>
       </div>
     </section>
 
-    <!-- ===== Suis-nous ===== -->
-    <section class="section" aria-labelledby="titre-suis-nous">
-      <div class="conteneur">
+    <!-- ===== Suis-nous et appel au contact ===== -->
+    <section class="section" aria-label="Nous suivre et nous écrire">
+      <div class="conteneur duo">
         <div class="suis-nous">
           <h2 class="suis-nous__titre" id="titre-suis-nous">Suis-nous</h2>
           <p class="suis-nous__texte">Les vidéos sortent d'abord sur les réseaux. Abonne-toi pour ne rater aucun gros plan.</p>
-          <p class="suis-nous__compte">@doq.officiel</p>
+          <p class="suis-nous__compte" translate="no">@doq.officiel</p>
           <ul class="reseaux" data-reseaux>
             <li><a class="reseaux__lien" href="https://www.instagram.com/doq.officiel" target="_blank" rel="noopener">Instagram</a></li>
           </ul>
         </div>
-      </div>
-    </section>
-
-    <!-- ===== Appel au contact ===== -->
-    <section class="section" aria-labelledby="titre-appel">
-      <div class="conteneur">
         <div class="appel">
           <div>
             <h2 class="appel__titre" id="titre-appel">Tu fais un métier <mark>hors du commun</mark>&nbsp;?</h2>
@@ -164,7 +177,7 @@
       </div>
       <div class="pied__bas">
         <p>&copy; <span data-annee>2026</span> DoQ. Tous droits réservés.</p>
-        <p>@doq.officiel</p>
+        <p><a href="a-propos.html#credits">Crédits photos</a> · <span translate="no">@doq.officiel</span></p>
       </div>
     </div>
   </footer>
