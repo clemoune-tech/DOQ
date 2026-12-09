@@ -107,6 +107,14 @@ mark {
   box-decoration-break: clone;
 }
 
+/* Dans les grands titres (interlignage serré), le jaune est une bande
+   qui ne recouvre pas les jambages de la ligne du dessus */
+h1 mark,
+h2 mark {
+  padding: 0 0.12em;
+  background: linear-gradient(to bottom, transparent 0.16em, var(--couleur-jaune) 0.16em, var(--couleur-jaune) calc(100% - 0.04em), transparent calc(100% - 0.04em));
+}
+
 /* Mention des contenus provisoires */
 .badge-exemple {
   display: inline-block;
@@ -181,6 +189,8 @@ button:hover .fleche { transform: translateX(4px); }
   transition: background-color var(--duree) var(--courbe), border-color var(--duree) var(--courbe);
 }
 .pastille:hover { border-color: var(--couleur-bleu); }
+.section--ciel .pastille { background: var(--couleur-blanc); border-color: var(--couleur-blanc); }
+.section--ciel .pastille:hover { border-color: var(--couleur-bleu); }
 .pastille--active,
 .pastille[aria-pressed="true"] {
   background: var(--couleur-bleu);
@@ -366,6 +376,7 @@ button:hover .fleche { transform: translateX(4px); }
 /* ---------- 7. Sections ---------- */
 .section { padding-block: var(--espace-8); }
 .section--ciel { background: var(--couleur-ciel); }
+.section:not(.section--ciel) + .section:not(.section--ciel) { padding-top: 0; }
 
 .section__entete {
   display: flex;
@@ -501,6 +512,7 @@ button:hover .fleche { transform: translateX(4px); }
 
 /* ---------- 11. Appel au contact ---------- */
 .appel {
+  margin-bottom: var(--espace-4);
   display: grid;
   gap: var(--espace-5);
   padding: var(--espace-7) var(--espace-5);
@@ -513,7 +525,6 @@ button:hover .fleche { transform: translateX(4px); }
 
 /* ---------- 12. Pied de page ---------- */
 .pied {
-  margin-top: var(--espace-8);
   padding-block: var(--espace-7) var(--espace-5);
   background: var(--couleur-bleu);
   color: var(--couleur-ciel);
@@ -531,7 +542,7 @@ button:hover .fleche { transform: translateX(4px); }
 .pied a { color: var(--couleur-blanc); }
 .pied__liste a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
 .pied__liste a:hover { text-decoration: underline; }
-.pied__email { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; overflow-wrap: anywhere; }
+.pied__email { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; font-size: 0.9375rem; overflow-wrap: anywhere; }
 .pied__bas {
   display: flex;
   flex-wrap: wrap;
@@ -567,9 +578,10 @@ button:hover .fleche { transform: translateX(4px); }
   padding-bottom: var(--espace-2);
   scrollbar-width: thin;
   -webkit-overflow-scrolling: touch;
+  min-height: 52px; /* place réservée avant l'arrivée des pastilles (évite un décalage) */
 }
 
-.filtres__resultat { font-weight: 500; color: var(--couleur-ardoise); }
+.filtres__resultat { min-height: 1.6em; font-weight: 500; color: var(--couleur-ardoise); }
 
 .vide {
   padding: var(--espace-7) var(--espace-5);
@@ -601,10 +613,19 @@ textarea.champ__saisie { min-height: 10rem; resize: vertical; }
 
 /* ---------- 15. Page article ---------- */
 .fil-ariane { padding-block: var(--espace-4); font-size: var(--taille-petit); }
-.fil-ariane ol { list-style: none; display: flex; flex-wrap: wrap; gap: var(--espace-2); }
+.fil-ariane ol { list-style: none; display: flex; gap: var(--espace-2); min-width: 0; }
+.fil-ariane li { flex: none; }
+.fil-ariane li:last-child { flex: 1 1 auto; min-width: 0; display: flex; }
 .fil-ariane li + li::before { content: "/"; margin-right: var(--espace-2); color: var(--couleur-ardoise); }
 .fil-ariane a { display: inline-flex; min-height: 44px; align-items: center; }
-.fil-ariane [aria-current] { display: inline-flex; min-height: 44px; align-items: center; }
+.fil-ariane [aria-current] {
+  display: block;
+  min-width: 0;
+  line-height: 44px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
 
 .article { padding-bottom: var(--espace-7); }
 .article__entete { max-width: 48rem; }
@@ -684,7 +705,7 @@ textarea.champ__saisie { min-height: 10rem; resize: vertical; }
   color: var(--couleur-blanc);
   font-family: var(--police-titre);
   font-weight: 700;
-  font-size: 1.25rem;
+  font-size: 1.0625rem;
   line-height: 1.3;
   overflow-wrap: anywhere;
 }
@@ -733,7 +754,7 @@ textarea.champ__saisie { min-height: 10rem; resize: vertical; }
 
   .appel { grid-template-columns: 1fr auto; align-items: center; padding: var(--espace-8) var(--espace-7); }
 
-  .pied__grille { grid-template-columns: 2fr 1fr 1fr; }
+  .pied__grille { grid-template-columns: 1.4fr 0.8fr 1.4fr; }
 
   .filtres { grid-template-columns: minmax(0, 1fr); }
   .filtres__categories { flex-wrap: wrap; overflow: visible; }
@@ -744,6 +765,7 @@ textarea.champ__saisie { min-height: 10rem; resize: vertical; }
   .contact__email-bloc { position: sticky; top: calc(var(--hauteur-entete) + var(--espace-5)); }
 
   .article__question { font-size: 1.75rem; padding: var(--espace-6); }
+  .contact__email { font-size: 1.25rem; }
 }
 
 /* =====================================================================
