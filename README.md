@@ -72,6 +72,7 @@ Tout se passe dans `data/articles.json`, sans toucher au code. Ajoute un bloc da
 | `resume` | oui | Chapô, affiché sur les cartes et utilisé comme description de la page |
 | `contenu` | oui | Liste de paragraphes. `## ` au début = intertitre, `? ` au début = question DoQ (bloc bleu avec le « ? » jaune) |
 | `lienSocial` | non | Lien vers le post Instagram, TikTok ou YouTube (bouton « Voir la vidéo sur … »). Mettre `null` sinon |
+| `credit` | non | Crédit de la photo, affiché dessous : `{"auteur": "…", "licence": "…", "source": "https://…"}`. Inutile pour vos propres photos |
 | `exemple` | non | `true` affiche un badge « Exemple ». À retirer sur les vrais contenus |
 
 **Images.** Pour un affichage rapide sur téléphone, prépare chaque image en **WebP**, format 3:2, en trois largeurs,
@@ -180,13 +181,17 @@ branche **main**, dossier **/ (root)**, puis **Save**. Chaque push sur `main` me
 Tout le texte provisoire est signalé par un commentaire `<!-- À REMPLACER -->` dans le HTML.
 
 - `data/articles.json` : les 6 contenus sont des exemples (textes inventés, badge « Exemple »).
-- `assets/img/contenus/attente-*.webp` : images d'attente neutres.
+- `assets/img/contenus/*-400/800/1200.webp` : photos libres provisoires (Wikimedia Commons), créditées sous chaque
+  contenu et dans la section « Crédits photos » de `a-propos.html`. Quand les vraies photos arrivent, supprime cette
+  section et le lien « Crédits photos » du pied de page.
+- `assets/img/contenus/une-cordiste-facade-*.webp` : photo provisoire de la loupe du bandeau d'accueil.
+- `assets/img/contenus/attente-*.webp` : images d'attente neutres (utilisées si un contenu n'a pas d'image).
 - `index.html` : texte de présentation du bandeau.
 - `a-propos.html` : présentation du média et section « L'équipe ».
 - `https://doq.example` : nom de domaine (voir plus haut).
 
 ## Qualité
 
-Vérifié le 9 décembre 2026 à 360, 390, 768 et 1440 px : aucun défilement horizontal, aucune erreur dans la console,
-aucun lien cassé. Lighthouse (mobile) : 99–100 en Performance, 100 en Accessibilité, Bonnes pratiques et SEO
+Vérifié le 9 décembre 2026 à 320, 360, 390, 768 et 1440 px (Playwright et playwright-cli) : aucun défilement horizontal, aucune erreur dans la console,
+aucun lien cassé. Lighthouse (mobile) : 94–100 en Performance, 100 en Accessibilité, Bonnes pratiques et SEO
 (la page 404 est volontairement en `noindex`).
