@@ -1,0 +1,84 @@
+/* =====================================================================
+   DoQ — Tokens de la direction artistique
+   Toutes les couleurs, polices et espacements du site sont ici.
+   Référence : DESIGN.md et assets/maquette/planche-06-couleurs-typographie.jpg
+   ===================================================================== */
+
+:root {
+  /* ---- Palette de la charte ---- */
+  --couleur-bleu: #000080;      /* Bleu DoQ : la marque, fonds pleins, titres */
+  --couleur-nuit: #071A4C;      /* Bleu nuit : fonds sombres, ombres */
+  --couleur-ardoise: #2B3858;   /* Ardoise : textes secondaires, légendes */
+  --couleur-ciel: #DDEFFE;      /* Ciel : fonds clairs, cartouches */
+  --couleur-jaune: #FFC600;     /* Jaune question : la voix de DoQ, 5 % max */
+  --couleur-blanc: #FFFFFF;
+
+  /* ---- Variantes web (voir DESIGN.md, section accessibilité) ---- */
+  --couleur-bordure: #C9D9EE;   /* Ciel foncé, séparateurs décoratifs */
+  --couleur-anneau: #0A1F7A;    /* Anneau décoratif sur fond bleu DoQ */
+
+  /* ---- Rôles ---- */
+  --fond: var(--couleur-blanc);
+  --texte: var(--couleur-ardoise);
+  --titre: var(--couleur-bleu);
+  --focus: var(--couleur-bleu);
+
+  /* ---- Typographies (équivalents Google Fonts proposés par la charte) ---- */
+  --police-titre: "Sora", "TT Firs Neue", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --police-texte: "Figtree", "Codec Pro", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* ---- Tailles de texte (mobile, ajustées plus bas) ---- */
+  --taille-h1: 2.25rem;
+  --taille-h2: 1.75rem;
+  --taille-h3: 1.25rem;
+  --taille-chapo: 1.125rem;
+  --taille-texte: 1rem;
+  --taille-petit: 0.875rem;
+
+  /* ---- Espacements ---- */
+  --espace-1: 0.25rem;
+  --espace-2: 0.5rem;
+  --espace-3: 0.75rem;
+  --espace-4: 1rem;
+  --espace-5: 1.5rem;
+  --espace-6: 2rem;
+  --espace-7: 3rem;
+  --espace-8: 4rem;
+  --espace-9: 6rem;
+
+  /* ---- Mise en page ---- */
+  --largeur-max: 75rem;         /* 1200 px */
+  --largeur-texte: 42rem;
+  --marge: 1.25rem;
+  --hauteur-entete: 4rem;
+
+  /* ---- Formes ---- */
+  --rayon-carte: 1rem;
+  --rayon-petit: 0.375rem;
+  --rayon-pilule: 999px;
+  --angle-manche: 50deg;        /* La diagonale de la loupe */
+
+  /* ---- Mouvement ---- */
+  --duree: 200ms;
+  --courbe: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@media (min-width: 768px) {
+  :root {
+    --taille-h1: 3.25rem;
+    --taille-h2: 2.25rem;
+    --taille-h3: 1.3125rem;
+    --marge: 2rem;
+    --rayon-carte: 1.25rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  :root {
+    --taille-h1: 4.5rem;
+    --taille-h2: 2.75rem;
+    --taille-h3: 1.375rem;
+    --taille-chapo: 1.25rem;
+    --taille-texte: 1.0625rem;
+  }
+}

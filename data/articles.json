@@ -1,0 +1,111 @@
+{
+  "_aRemplacer": "À REMPLACER : les 6 contenus ci-dessous sont des exemples (textes et images provisoires). Le champ \"exemple\": true affiche un badge « Exemple » sur le site ; supprime-le pour un vrai contenu. Mode d'emploi dans le README.",
+  "articles": [
+    {
+      "titre": "Elle répare les ponts à 80 mètres du sol",
+      "slug": "cordiste-ponts-80-metres",
+      "date": "2026-12-05",
+      "categorie": "Métiers de l'extrême",
+      "image": "assets/img/contenus/attente-1",
+      "imageAlt": "Image provisoire : visuel à venir",
+      "resume": "24 heures avec Camille, cordiste sur ouvrages d'art. Le vide, le vent, et une question que tout le monde se pose : tu gagnes combien ?",
+      "contenu": [
+        "Texte provisoire. Camille est cordiste depuis huit ans. Son bureau, c'est la face cachée des ponts, suspendue à deux cordes, au-dessus de la rivière.",
+        "## 5 h 30, le premier café",
+        "Avant de descendre, il y a le contrôle du matériel. Chaque mousqueton, chaque nœud. « Ici, on ne laisse rien au hasard. »",
+        "? Tu n'as jamais eu peur",
+        "« Au début, j'avais le vertige. Le vide, on finit par l'oublier. Ce qu'on n'oublie jamais, c'est la vérification. »",
+        "## Ce que personne ne raconte",
+        "Texte provisoire à remplacer par le vrai récit du reportage."
+      ],
+      "lienSocial": "https://www.instagram.com/doq.officiel",
+      "exemple": true
+    },
+    {
+      "titre": "Boulangère de nuit : la ville dort, elle pétrit",
+      "slug": "boulangere-de-nuit",
+      "date": "2026-11-28",
+      "categorie": "La nuit",
+      "image": "assets/img/contenus/attente-2",
+      "imageAlt": "Image provisoire : visuel à venir",
+      "resume": "Réveil à 1 h 45, premières baguettes à 5 h. On a suivi Inès dans son fournil pendant une journée complète, à l'envers.",
+      "contenu": [
+        "Texte provisoire. Quand Inès arrive au fournil, la rue est vide. Le pétrin tourne déjà depuis vingt minutes.",
+        "? Comment tu dors",
+        "« En deux fois. Quatre heures l'après-midi, trois heures le soir. Mon corps s'est habitué, ma vie sociale un peu moins. »",
+        "## Le moment préféré",
+        "Texte provisoire à remplacer par le vrai récit du reportage."
+      ],
+      "lienSocial": null,
+      "exemple": true
+    },
+    {
+      "titre": "Soigneur de loups, le métier qu'on croit connaître",
+      "slug": "soigneur-de-loups",
+      "date": "2026-11-21",
+      "categorie": "Nature et animaux",
+      "image": "assets/img/contenus/attente-3",
+      "imageAlt": "Image provisoire : visuel à venir",
+      "resume": "Non, il ne les caresse pas. Une journée avec Hugo, soigneur dans un parc animalier, entre nourrissage, observation et paperasse.",
+      "contenu": [
+        "Texte provisoire. Hugo s'occupe d'une meute de sept loups. Sa première règle : ne jamais entrer dans l'enclos quand ils sont dedans.",
+        "? C'est quoi, le plus dur",
+        "« Le froid, l'hiver. Et expliquer aux gens que je ne suis pas leur copain. »",
+        "Texte provisoire à remplacer par le vrai récit du reportage."
+      ],
+      "lienSocial": null,
+      "exemple": true
+    },
+    {
+      "titre": "Accordeur de pianos : l'oreille comme outil",
+      "slug": "accordeur-de-pianos",
+      "date": "2026-11-14",
+      "categorie": "Artisanat",
+      "image": "assets/img/contenus/attente-4",
+      "imageAlt": "Image provisoire : visuel à venir",
+      "resume": "230 cordes, une clé, et deux heures de concentration. Marc accorde jusqu'à quatre pianos par jour, des salles de concert aux salons.",
+      "contenu": [
+        "Texte provisoire. Marc entre, pose sa mallette, et ouvre le piano sans un mot. Il écoute d'abord.",
+        "? Tu entends des fausses notes partout",
+        "« Partout. Au supermarché, dans les pubs, dans les sonneries de téléphone. C'est une malédiction. »",
+        "Texte provisoire à remplacer par le vrai récit du reportage."
+      ],
+      "lienSocial": null,
+      "exemple": true
+    },
+    {
+      "titre": "Scaphandrier : travailler sans rien voir",
+      "slug": "scaphandrier-travaux-sous-marins",
+      "date": "2026-11-07",
+      "categorie": "Métiers de l'extrême",
+      "image": "assets/img/contenus/attente-5",
+      "imageAlt": "Image provisoire : visuel à venir",
+      "resume": "Dans l'eau d'un port, la visibilité tombe à 20 centimètres. Thomas soude, coupe et inspecte au toucher. On est descendus avec lui (presque).",
+      "contenu": [
+        "Texte provisoire. Le casque pèse quinze kilos. Une fois sous l'eau, Thomas ne voit plus ses mains.",
+        "? Tu fais comment pour souder sans voir",
+        "« Je compte, je touche, je sens la chaleur à travers le gant. Le reste, c'est de la répétition. »",
+        "Texte provisoire à remplacer par le vrai récit du reportage."
+      ],
+      "lienSocial": null,
+      "exemple": true
+    },
+    {
+      "titre": "24 h avec une créatrice de contenu",
+      "slug": "24h-creatrice-de-contenu",
+      "date": "2026-10-31",
+      "categorie": "Personnalités",
+      "image": "assets/img/contenus/attente-6",
+      "imageAlt": "Image provisoire : visuel à venir",
+      "resume": "Derrière une vidéo de 30 secondes, il y a une journée entière. On a suivi une créatrice de contenu de l'idée à la publication.",
+      "contenu": [
+        "Texte provisoire. 8 h : réunion avec une marque. 10 h : tournage. 16 h : montage. 21 h : publication. Et les commentaires.",
+        "? Qu'est-ce que personne ne sait sur ton métier",
+        "« Que je passe plus de temps sur des tableurs que devant la caméra. »",
+        "Texte provisoire à remplacer par le vrai récit du reportage."
+      ],
+      "lienSocial": null,
+      "exemple": true
+    }
+  ]
+}
