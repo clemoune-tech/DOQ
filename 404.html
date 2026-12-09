@@ -2,6 +2,9 @@
 <html lang="fr" class="sans-js">
 <head>
   <meta charset="utf-8">
+  <!-- Cette page est servie pour n'importe quelle adresse inconnue : on fixe la base des liens.
+       Racine du domaine (nginx) ou premier dossier (GitHub Pages : /DOQ/). -->
+  <script>(function(){var b="/";if(/\.github\.io$/.test(location.hostname)){var d=location.pathname.split("/")[1];if(d)b="/"+d+"/";}var e=document.createElement("base");e.href=b;document.head.appendChild(e);document.addEventListener("DOMContentLoaded",function(){var l=document.querySelector(".lien-evitement");if(l)l.href=location.href.split("#")[0]+"#contenu";});})();</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Page introuvable · DoQ</title>
   <meta name="description" content="Cette page n'existe pas sur le site de DoQ.">
@@ -26,18 +29,18 @@
   <meta name="twitter:image" content="https://doq.example/assets/img/partage-doq.png">
 
   <!-- Icônes -->
-  <link rel="icon" href="/assets/icons/favicon.ico" sizes="32x32">
-  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
-  <link rel="manifest" href="/site.webmanifest">
+  <link rel="icon" href="assets/icons/favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
 
   <!-- Polices : Sora (titres) et Figtree (textes), remplaçantes de TT Firs Neue et Codec Pro -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&amp;family=Sora:wght@600;700&amp;display=swap">
 
-  <link rel="stylesheet" href="/css/variables.css">
-  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
   <!-- Le JavaScript est actif : on retire la classe de secours tout de suite (évite un flash du menu) -->
   <script>document.documentElement.classList.remove("sans-js");</script>
 </head>
@@ -46,8 +49,8 @@
 
   <header class="entete">
     <div class="conteneur entete__barre">
-      <a class="entete__logo" href="/">
-        <img src="/assets/img/logo-doq.svg" alt="DoQ, retour à l'accueil" width="92" height="53">
+      <a class="entete__logo" href="./">
+        <img src="assets/img/logo-doq.svg" alt="DoQ, retour à l'accueil" width="92" height="53">
       </a>
       <button class="bouton-menu" type="button" aria-expanded="false" aria-controls="navigation">
         <span class="bouton-menu__icone" aria-hidden="true"><span></span><span></span><span></span></span>
@@ -55,10 +58,10 @@
       </button>
       <nav class="nav" id="navigation" aria-label="Navigation principale">
         <ul class="nav__liste">
-          <li><a class="nav__lien" href="/">Accueil</a></li>
-          <li><a class="nav__lien" href="/articles.html">Contenus</a></li>
-          <li><a class="nav__lien" href="/a-propos.html">À propos</a></li>
-          <li><a class="nav__lien" href="/contact.html">Contact</a></li>
+          <li><a class="nav__lien" href="./">Accueil</a></li>
+          <li><a class="nav__lien" href="articles.html">Contenus</a></li>
+          <li><a class="nav__lien" href="a-propos.html">À propos</a></li>
+          <li><a class="nav__lien" href="contact.html">Contact</a></li>
         </ul>
       </nav>
     </div>
@@ -71,8 +74,8 @@
       <h1 class="erreur__titre" id="titre-erreur">On a beau zoomer, cette page <mark>n'existe pas</mark>.</h1>
       <p class="erreur__texte">Le lien est peut-être cassé, ou le contenu a changé d'adresse. Pas de panique, tout le reste est là.</p>
       <div class="erreur__actions">
-        <a class="bouton" href="/">Retour à l'accueil</a>
-        <a class="bouton bouton--secondaire" href="/articles.html">Voir les contenus</a>
+        <a class="bouton" href="./">Retour à l'accueil</a>
+        <a class="bouton bouton--secondaire" href="articles.html">Voir les contenus</a>
       </div>
     </section>
   </main>
@@ -81,16 +84,16 @@
     <div class="conteneur">
       <div class="pied__grille">
         <div>
-          <img class="pied__logo" src="/assets/img/logo-doq-blanc.svg" alt="DoQ" width="110" height="63" loading="lazy">
+          <img class="pied__logo" src="assets/img/logo-doq-blanc.svg" alt="DoQ" width="110" height="63" loading="lazy">
           <p class="pied__signature">Les métiers qu'on ne voit pas, en gros plan.</p>
         </div>
         <nav aria-label="Pied de page">
           <h2 class="pied__titre">Naviguer</h2>
           <ul class="pied__liste">
-            <li><a href="/">Accueil</a></li>
-            <li><a href="/articles.html">Contenus</a></li>
-            <li><a href="/a-propos.html">À propos</a></li>
-            <li><a href="/contact.html">Contact</a></li>
+            <li><a href="./">Accueil</a></li>
+            <li><a href="articles.html">Contenus</a></li>
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
           </ul>
         </nav>
         <div>
@@ -108,7 +111,7 @@
     </div>
   </footer>
 
-  <script src="/js/config.js" defer></script>
-  <script src="/js/main.js" defer></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
 </body>
 </html>

@@ -165,8 +165,15 @@ server {
 Puis `sudo nginx -t && sudo systemctl reload nginx`. Pour le HTTPS : `sudo apt install certbot python3-certbot-nginx`
 puis `sudo certbot --nginx -d mon-domaine.fr`. Mise à jour du site : `cd /var/www/doq && sudo git pull`.
 
-`404.html` utilise des chemins absolus (`/css/...`) pour fonctionner quelle que soit l'adresse demandée :
-le site doit donc être servi à la racine du domaine.
+`404.html` est servie pour n'importe quelle adresse inconnue : un petit script y fixe la base des liens
+(racine du domaine sur nginx, `/DOQ/` sur GitHub Pages). Le reste du site n'utilise que des chemins relatifs,
+il fonctionne donc aussi dans un sous-dossier.
+
+## Aperçu avec GitHub Pages
+
+Le site peut être vu gratuitement sur https://clemoune-tech.github.io/DOQ/ :
+dans le dépôt GitHub, **Settings → Pages → Build and deployment**, choisir **Deploy from a branch**,
+branche **main**, dossier **/ (root)**, puis **Save**. Chaque push sur `main` met le site à jour en une ou deux minutes.
 
 ## À remplacer (contenu provisoire)
 
