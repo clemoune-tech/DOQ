@@ -351,6 +351,17 @@
 
       var figure = creer("figure", { class: "article__figure" });
       figure.appendChild(creerImage(article, "article__image", "(min-width: 1264px) 1200px, (min-width: 768px) calc(100vw - 4rem), calc(100vw - 2.5rem)", true));
+      // Crédit de la photo (champ facultatif "credit" dans articles.json)
+      if (article.credit && article.credit.auteur) {
+        var credit = creer("figcaption", { class: "article__credit" }, "Photo : ");
+        if (article.credit.source) {
+          credit.appendChild(creer("a", { href: article.credit.source, target: "_blank", rel: "noopener" }, article.credit.auteur));
+        } else {
+          credit.appendChild(document.createTextNode(article.credit.auteur));
+        }
+        if (article.credit.licence) credit.appendChild(document.createTextNode(", " + article.credit.licence));
+        figure.appendChild(credit);
+      }
       corps.appendChild(figure);
 
       var contenu = creer("div", { class: "article__contenu" });
