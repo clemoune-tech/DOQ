@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- À REMPLACER : « https://doq.example » par le vrai nom de domaine.
+     Ajouter une entrée <url> par contenu : https://domaine/article.html?slug=... -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://doq.example/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://doq.example/articles.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://doq.example/article.html?slug=cordiste-ponts-80-metres</loc><priority>0.7</priority></url>
+  <url><loc>https://doq.example/article.html?slug=boulangere-de-nuit</loc><priority>0.7</priority></url>
+  <url><loc>https://doq.example/article.html?slug=soigneur-de-loups</loc><priority>0.7</priority></url>
+  <url><loc>https://doq.example/article.html?slug=accordeur-de-pianos</loc><priority>0.7</priority></url>
+  <url><loc>https://doq.example/article.html?slug=scaphandrier-travaux-sous-marins</loc><priority>0.7</priority></url>
+  <url><loc>https://doq.example/article.html?slug=24h-creatrice-de-contenu</loc><priority>0.7</priority></url>
+  <url><loc>https://doq.example/a-propos.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://doq.example/contact.html</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+</urlset>

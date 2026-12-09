@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr" class="sans-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DoQ · Les métiers qu'on ne voit pas, en gros plan</title>
+  <meta name="description" content="DoQ, média vidéo : des reportages courts en immersion pendant 24 heures auprès de métiers hors du commun et de personnalités inspirantes.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#000080">
+  <link rel="canonical" href="https://doq.example/">
+
+  <!-- Partage (Open Graph et Twitter Card) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DoQ">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="DoQ · Les métiers qu'on ne voit pas, en gros plan">
+  <meta property="og:description" content="DoQ, média vidéo : des reportages courts en immersion pendant 24 heures auprès de métiers hors du commun et de personnalités inspirantes.">
+  <meta property="og:url" content="https://doq.example/">
+  <meta property="og:image" content="https://doq.example/assets/img/partage-doq.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo DoQ sur fond bleu : les métiers qu'on ne voit pas, en gros plan.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DoQ · Les métiers qu'on ne voit pas, en gros plan">
+  <meta name="twitter:description" content="DoQ, média vidéo : des reportages courts en immersion pendant 24 heures auprès de métiers hors du commun et de personnalités inspirantes.">
+  <meta name="twitter:image" content="https://doq.example/assets/img/partage-doq.png">
+
+  <!-- Icônes -->
+  <link rel="icon" href="assets/icons/favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Polices : Sora (titres) et Figtree (textes), remplaçantes de TT Firs Neue et Codec Pro -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&amp;family=Sora:wght@600;700&amp;display=swap">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Le JavaScript est actif : on retire la classe de secours tout de suite (évite un flash du menu) -->
+  <script>document.documentElement.classList.remove("sans-js");</script>
+</head>
+<body data-page="accueil">
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <div class="conteneur entete__barre">
+      <a class="entete__logo" href="index.html">
+        <img src="assets/img/logo-doq.svg" alt="DoQ, retour à l'accueil" width="92" height="53">
+      </a>
+      <button class="bouton-menu" type="button" aria-expanded="false" aria-controls="navigation">
+        <span class="bouton-menu__icone" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="bouton-menu__texte">Menu</span>
+      </button>
+      <nav class="nav" id="navigation" aria-label="Navigation principale">
+        <ul class="nav__liste">
+          <li><a class="nav__lien" href="index.html" aria-current="page">Accueil</a></li>
+          <li><a class="nav__lien" href="articles.html">Contenus</a></li>
+          <li><a class="nav__lien" href="a-propos.html">À propos</a></li>
+          <li><a class="nav__lien" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <!-- ===== Bandeau : le logo, la signature, deux appels ===== -->
+    <section class="bandeau" aria-labelledby="titre-bandeau">
+      <div class="conteneur">
+        <img class="bandeau__logo" src="assets/img/logo-doq-blanc.svg" alt="DoQ" width="220" height="127" fetchpriority="high">
+        <h1 class="bandeau__titre" id="titre-bandeau">Les métiers qu'on ne voit pas, en <mark>gros plan</mark>.</h1>
+        <!-- À REMPLACER : texte de présentation provisoire -->
+        <p class="bandeau__texte">Des reportages courts, en immersion pendant 24 heures, avec celles et ceux qui font des métiers hors du commun. On pose les questions que tout le monde se pose.</p>
+        <div class="bandeau__actions">
+          <a class="bouton bouton--clair" href="articles.html">Voir les contenus <span class="fleche" aria-hidden="true">→</span></a>
+          <a class="bouton bouton--contour-clair" href="contact.html">Pose ta question</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Derniers contenus (remplis depuis data/articles.json) ===== -->
+    <section class="section" aria-labelledby="titre-derniers">
+      <div class="conteneur">
+        <div class="section__entete">
+          <h2 class="section__titre" id="titre-derniers">Derniers contenus</h2>
+          <a class="lien-fleche" href="articles.html">Tous les contenus <span class="fleche" aria-hidden="true">→</span></a>
+        </div>
+        <ul class="grille-cartes" id="derniers-contenus">
+          <li><p class="chargement">Chargement des contenus…</p></li>
+        </ul>
+        <noscript><p>Active JavaScript pour voir les contenus, ou <a href="articles.html">ouvre la liste complète</a>.</p></noscript>
+      </div>
+    </section>
+
+    <!-- ===== Catégories ===== -->
+    <section class="section section--ciel" aria-labelledby="titre-categories">
+      <div class="conteneur">
+        <div class="section__entete">
+          <div>
+            <h2 class="section__titre" id="titre-categories">Explore par catégorie</h2>
+            <p class="section__intro">Du vide sous un pont au fournil à 2 heures du matin : choisis ton terrain.</p>
+          </div>
+        </div>
+        <ul class="categories" id="liste-categories">
+          <li><a class="pastille" href="articles.html">Tous les contenus</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Suis-nous ===== -->
+    <section class="section" aria-labelledby="titre-suis-nous">
+      <div class="conteneur">
+        <div class="suis-nous">
+          <h2 class="suis-nous__titre" id="titre-suis-nous">Suis-nous</h2>
+          <p class="suis-nous__texte">Les vidéos sortent d'abord sur les réseaux. Abonne-toi pour ne rater aucun gros plan.</p>
+          <p class="suis-nous__compte">@doq.officiel</p>
+          <ul class="reseaux" data-reseaux>
+            <li><a class="reseaux__lien" href="https://www.instagram.com/doq.officiel" target="_blank" rel="noopener">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Appel au contact ===== -->
+    <section class="section" aria-labelledby="titre-appel">
+      <div class="conteneur">
+        <div class="appel">
+          <div>
+            <h2 class="appel__titre" id="titre-appel">Tu fais un métier <mark>hors du commun</mark>&nbsp;?</h2>
+            <p class="appel__texte">Ou tu connais quelqu'un qui en fait un&nbsp;? Écris-nous, on vient poser nos questions.</p>
+          </div>
+          <div class="appel__actions">
+            <a class="bouton" href="contact.html">Nous écrire <span class="fleche" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <div class="pied__grille">
+        <div>
+          <img class="pied__logo" src="assets/img/logo-doq-blanc.svg" alt="DoQ" width="110" height="63" loading="lazy">
+          <p class="pied__signature">Les métiers qu'on ne voit pas, en gros plan.</p>
+        </div>
+        <nav aria-label="Pied de page">
+          <h2 class="pied__titre">Naviguer</h2>
+          <ul class="pied__liste">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="articles.html">Contenus</a></li>
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 class="pied__titre">Nous suivre et nous écrire</h2>
+          <ul class="reseaux reseaux--compact" data-reseaux="compact">
+            <li><a class="reseaux__lien" href="https://www.instagram.com/doq.officiel" target="_blank" rel="noopener" aria-label="DoQ sur Instagram (nouvel onglet)">Instagram</a></li>
+          </ul>
+          <a class="pied__email" href="mailto:doqsocialmedia@gmail.com" data-email data-email-texte>doqsocialmedia@gmail.com</a>
+        </div>
+      </div>
+      <div class="pied__bas">
+        <p>&copy; <span data-annee>2026</span> DoQ. Tous droits réservés.</p>
+        <p>@doq.officiel</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/articles.js" defer></script>
+</body>
+</html>

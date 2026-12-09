@@ -1,0 +1,6 @@
+# Robots du site DoQ
+User-agent: *
+Allow: /
+
+# À REMPLACER : mettre le vrai nom de domaine
+Sitemap: https://doq.example/sitemap.xml

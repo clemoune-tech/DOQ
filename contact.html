@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr" class="sans-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact · DoQ</title>
+  <meta name="description" content="Écris à DoQ : propose un métier à filmer, deviens notre prochain invité ou parle-nous d'un partenariat. doqsocialmedia@gmail.com">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#000080">
+  <link rel="canonical" href="https://doq.example/contact.html">
+
+  <!-- Partage (Open Graph et Twitter Card) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DoQ">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Contact · DoQ">
+  <meta property="og:description" content="Écris à DoQ : propose un métier à filmer, deviens notre prochain invité ou parle-nous d'un partenariat. doqsocialmedia@gmail.com">
+  <meta property="og:url" content="https://doq.example/contact.html">
+  <meta property="og:image" content="https://doq.example/assets/img/partage-doq.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo DoQ sur fond bleu : les métiers qu'on ne voit pas, en gros plan.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contact · DoQ">
+  <meta name="twitter:description" content="Écris à DoQ : propose un métier à filmer, deviens notre prochain invité ou parle-nous d'un partenariat. doqsocialmedia@gmail.com">
+  <meta name="twitter:image" content="https://doq.example/assets/img/partage-doq.png">
+
+  <!-- Icônes -->
+  <link rel="icon" href="assets/icons/favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Polices : Sora (titres) et Figtree (textes), remplaçantes de TT Firs Neue et Codec Pro -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&amp;family=Sora:wght@600;700&amp;display=swap">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Le JavaScript est actif : on retire la classe de secours tout de suite (évite un flash du menu) -->
+  <script>document.documentElement.classList.remove("sans-js");</script>
+</head>
+<body data-page="contact">
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <div class="conteneur entete__barre">
+      <a class="entete__logo" href="index.html">
+        <img src="assets/img/logo-doq.svg" alt="DoQ, retour à l'accueil" width="92" height="53">
+      </a>
+      <button class="bouton-menu" type="button" aria-expanded="false" aria-controls="navigation">
+        <span class="bouton-menu__icone" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="bouton-menu__texte">Menu</span>
+      </button>
+      <nav class="nav" id="navigation" aria-label="Navigation principale">
+        <ul class="nav__liste">
+          <li><a class="nav__lien" href="index.html">Accueil</a></li>
+          <li><a class="nav__lien" href="articles.html">Contenus</a></li>
+          <li><a class="nav__lien" href="a-propos.html">À propos</a></li>
+          <li><a class="nav__lien" href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <header class="page-entete">
+      <div class="conteneur">
+        <h1 class="page-entete__titre">Pose ta question.</h1>
+        <p class="page-entete__texte">Tu as un métier hors du commun, une idée de reportage ou un projet avec nous&nbsp;? On lit tout.</p>
+      </div>
+    </header>
+
+    <section class="section" aria-label="Nous contacter">
+      <div class="conteneur contact">
+        <div class="contact__email-bloc">
+          <h2>Écris-nous directement</h2>
+          <a class="contact__email" href="mailto:doqsocialmedia@gmail.com" data-email data-email-texte>doqsocialmedia@gmail.com</a>
+          <p>On te répond dès que possible. Tu peux aussi nous écrire sur nos réseaux.</p>
+          <ul class="reseaux" data-reseaux>
+            <li><a class="reseaux__lien" href="https://www.instagram.com/doq.officiel" target="_blank" rel="noopener">Instagram</a></li>
+          </ul>
+        </div>
+
+        <form class="formulaire" id="formulaire-contact" novalidate aria-labelledby="titre-formulaire">
+          <div>
+            <h2 class="section__titre" id="titre-formulaire">Ou passe par ce formulaire</h2>
+            <p class="formulaire__note">Il n'envoie rien tout seul : il ouvre ton application mail avec le message déjà rédigé. Les champs marqués d'un * sont obligatoires.</p>
+          </div>
+
+          <div class="champ">
+            <label class="champ__label" for="nom">Ton prénom et nom *</label>
+            <input class="champ__saisie" type="text" id="nom" name="nom" required autocomplete="name" aria-describedby="nom-erreur">
+            <p class="champ__erreur" id="nom-erreur" hidden></p>
+          </div>
+
+          <div class="champ">
+            <label class="champ__label" for="email">Ton e-mail</label>
+            <p class="champ__aide" id="email-aide">Facultatif : il sera ajouté à la fin du message.</p>
+            <input class="champ__saisie" type="email" id="email" name="email" autocomplete="email" inputmode="email" aria-describedby="email-aide email-erreur">
+            <p class="champ__erreur" id="email-erreur" hidden></p>
+          </div>
+
+          <div class="champ">
+            <label class="champ__label" for="sujet">Sujet *</label>
+            <select class="champ__saisie" id="sujet" name="sujet" required aria-describedby="sujet-erreur">
+              <option value="Proposer un métier">Proposer un métier à filmer</option>
+              <option value="Être interviewé">Être notre prochain invité</option>
+              <option value="Partenariat">Partenariat</option>
+              <option value="Presse">Presse</option>
+              <option value="Autre">Autre chose</option>
+            </select>
+            <p class="champ__erreur" id="sujet-erreur" hidden></p>
+          </div>
+
+          <div class="champ">
+            <label class="champ__label" for="message">Ton message *</label>
+            <textarea class="champ__saisie" id="message" name="message" required rows="6" aria-describedby="message-erreur"></textarea>
+            <p class="champ__erreur" id="message-erreur" hidden></p>
+          </div>
+
+          <div>
+            <button class="bouton" type="submit">Préparer mon e-mail <span class="fleche" aria-hidden="true">→</span></button>
+          </div>
+          <p class="partage__statut" id="formulaire-statut" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <div class="pied__grille">
+        <div>
+          <img class="pied__logo" src="assets/img/logo-doq-blanc.svg" alt="DoQ" width="110" height="63" loading="lazy">
+          <p class="pied__signature">Les métiers qu'on ne voit pas, en gros plan.</p>
+        </div>
+        <nav aria-label="Pied de page">
+          <h2 class="pied__titre">Naviguer</h2>
+          <ul class="pied__liste">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="articles.html">Contenus</a></li>
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 class="pied__titre">Nous suivre et nous écrire</h2>
+          <ul class="reseaux reseaux--compact" data-reseaux="compact">
+            <li><a class="reseaux__lien" href="https://www.instagram.com/doq.officiel" target="_blank" rel="noopener" aria-label="DoQ sur Instagram (nouvel onglet)">Instagram</a></li>
+          </ul>
+          <a class="pied__email" href="mailto:doqsocialmedia@gmail.com" data-email data-email-texte>doqsocialmedia@gmail.com</a>
+        </div>
+      </div>
+      <div class="pied__bas">
+        <p>&copy; <span data-annee>2026</span> DoQ. Tous droits réservés.</p>
+        <p>@doq.officiel</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

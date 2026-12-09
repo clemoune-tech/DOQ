@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr" class="sans-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>À propos · DoQ</title>
+  <meta name="description" content="DoQ est un média vidéo qui fait découvrir les métiers que personne ne voit, par ceux qui les font, en posant les questions que tout le monde se pose.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#000080">
+  <link rel="canonical" href="https://doq.example/a-propos.html">
+
+  <!-- Partage (Open Graph et Twitter Card) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DoQ">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="À propos · DoQ">
+  <meta property="og:description" content="DoQ est un média vidéo qui fait découvrir les métiers que personne ne voit, par ceux qui les font, en posant les questions que tout le monde se pose.">
+  <meta property="og:url" content="https://doq.example/a-propos.html">
+  <meta property="og:image" content="https://doq.example/assets/img/partage-doq.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo DoQ sur fond bleu : les métiers qu'on ne voit pas, en gros plan.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="À propos · DoQ">
+  <meta name="twitter:description" content="DoQ est un média vidéo qui fait découvrir les métiers que personne ne voit, par ceux qui les font, en posant les questions que tout le monde se pose.">
+  <meta name="twitter:image" content="https://doq.example/assets/img/partage-doq.png">
+
+  <!-- Icônes -->
+  <link rel="icon" href="assets/icons/favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Polices : Sora (titres) et Figtree (textes), remplaçantes de TT Firs Neue et Codec Pro -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&amp;family=Sora:wght@600;700&amp;display=swap">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Le JavaScript est actif : on retire la classe de secours tout de suite (évite un flash du menu) -->
+  <script>document.documentElement.classList.remove("sans-js");</script>
+</head>
+<body data-page="a-propos">
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <div class="conteneur entete__barre">
+      <a class="entete__logo" href="index.html">
+        <img src="assets/img/logo-doq.svg" alt="DoQ, retour à l'accueil" width="92" height="53">
+      </a>
+      <button class="bouton-menu" type="button" aria-expanded="false" aria-controls="navigation">
+        <span class="bouton-menu__icone" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="bouton-menu__texte">Menu</span>
+      </button>
+      <nav class="nav" id="navigation" aria-label="Navigation principale">
+        <ul class="nav__liste">
+          <li><a class="nav__lien" href="index.html">Accueil</a></li>
+          <li><a class="nav__lien" href="articles.html">Contenus</a></li>
+          <li><a class="nav__lien" href="a-propos.html" aria-current="page">À propos</a></li>
+          <li><a class="nav__lien" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <header class="page-entete">
+      <div class="conteneur">
+        <h1 class="page-entete__titre">Le Q de DoQ, c'est une question et une loupe.</h1>
+        <p class="page-entete__texte">Chaque vidéo DoQ fait la même chose : elle s'approche d'un métier qu'on croit connaître, ou qu'on ignore complètement, et elle le regarde de près.</p>
+      </div>
+    </header>
+
+    <section class="section" aria-labelledby="titre-media">
+      <div class="conteneur">
+        <!-- À REMPLACER : texte de présentation provisoire, à valider par l'équipe -->
+        <div class="texte-long">
+          <h2 id="titre-media">Un média en immersion</h2>
+          <p class="chapo">DoQ, c'est une série de reportages courts. On passe 24 heures avec des professionnels aux métiers méconnus ou extraordinaires, et avec des personnalités inspirantes.</p>
+          <p>On capte l'essentiel de leur métier : les gestes, les défis, la passion, et ce que personne ne raconte. Puis on condense le tout dans un format court, pensé pour le téléphone et les réseaux.</p>
+          <p>Notre règle : poser les questions que tout le monde se pose, même celles qu'on n'ose pas poser. <mark>Tu gagnes combien&nbsp;?</mark> Tu n'as jamais peur&nbsp;? Comment tu en es arrivé là&nbsp;?</p>
+        </div>
+
+        <ul class="trois-colonnes" aria-label="Ce qui nous guide">
+          <li class="encart">
+            <svg class="encart__icone" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="5"/><path d="M29.5 29.5 42 42" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg>
+            <h3 class="encart__titre">Mission</h3>
+            <p>Faire découvrir les métiers que personne ne voit, par ceux qui les font, en posant les questions que tout le monde se pose.</p>
+          </li>
+          <li class="encart">
+            <svg class="encart__icone" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="6" y="13" width="36" height="8" rx="4" fill="currentColor"/><rect x="6" y="27" width="36" height="8" rx="4" fill="#FFC600"/></svg>
+            <h3 class="encart__titre">Promesse</h3>
+            <p>En une vidéo, tu sais ce que fait vraiment la personne, combien elle gagne, comment elle y est arrivée et ce que personne ne raconte.</p>
+          </li>
+          <li class="encart">
+            <svg class="encart__icone" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M10 8 40 40M18 6l26 28" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg>
+            <h3 class="encart__titre">Ton</h3>
+            <p>Curieux, direct, bienveillant. On tutoie le spectateur, on respecte l'invité. Jamais moqueur, jamais institutionnel.</p>
+          </li>
+        </ul>
+
+        <!-- À REMPLACER : présentation de l'équipe -->
+        <div class="texte-long" style="margin-top:4rem">
+          <h2>L'équipe</h2>
+          <p>Texte provisoire : présente ici l'équipe DoQ (prénoms, rôles, une phrase chacun).</p>
+          <p>Une idée de métier à filmer&nbsp;? <a href="contact.html">Écris-nous</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <div class="pied__grille">
+        <div>
+          <img class="pied__logo" src="assets/img/logo-doq-blanc.svg" alt="DoQ" width="110" height="63" loading="lazy">
+          <p class="pied__signature">Les métiers qu'on ne voit pas, en gros plan.</p>
+        </div>
+        <nav aria-label="Pied de page">
+          <h2 class="pied__titre">Naviguer</h2>
+          <ul class="pied__liste">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="articles.html">Contenus</a></li>
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 class="pied__titre">Nous suivre et nous écrire</h2>
+          <ul class="reseaux reseaux--compact" data-reseaux="compact">
+            <li><a class="reseaux__lien" href="https://www.instagram.com/doq.officiel" target="_blank" rel="noopener" aria-label="DoQ sur Instagram (nouvel onglet)">Instagram</a></li>
+          </ul>
+          <a class="pied__email" href="mailto:doqsocialmedia@gmail.com" data-email data-email-texte>doqsocialmedia@gmail.com</a>
+        </div>
+      </div>
+      <div class="pied__bas">
+        <p>&copy; <span data-annee>2026</span> DoQ. Tous droits réservés.</p>
+        <p>@doq.officiel</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
